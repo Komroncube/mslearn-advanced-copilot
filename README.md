@@ -6,6 +6,32 @@ Gain more practical experience by using this repository that contains a Python W
 
 [![Powered by Awesome Copilot](https://img.shields.io/badge/Powered_by-Awesome_Copilot-blue?logo=githubcopilot)](https://aka.ms/awesome-github-copilot)
 
+## Quick Start
+
+Use these commands to get the project running locally:
+
+1. Create and activate a virtual environment.
+    ```bash
+    python -m venv .venv
+    source .venv/bin/activate
+    ```
+2. Install the project dependencies.
+    ```bash
+    pip install -r requirements.txt
+    ```
+3. Start the FastAPI app.
+    ```bash
+    uvicorn main:app --reload
+    ```
+4. Open the API documentation in your browser.
+    ```text
+    http://127.0.0.1:8000/docs
+    ```
+5. Run the test suite.
+    ```bash
+    pytest
+    ```
+
 ## Requirements
 
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
